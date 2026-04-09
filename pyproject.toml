@@ -1,0 +1,12 @@
+[project]
+name = "happy-dog"
+version = "0.1.0"
+description = "Subscription manager + AI recommendations"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "fastapi>=0.135.3",
+  "openai>=2.31.0",
+  "uvicorn>=0.44.0",
+]
+
